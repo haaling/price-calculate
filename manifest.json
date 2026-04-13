@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "顾客价利润计算器",
+  "version": "1.0.0",
+  "description": "输入人民币原价，按默认公式展示美元顾客价和人民币利润",
+  "permissions": [
+    "storage",
+    "sidePanel"
+  ],
+  "action": {
+    "default_title": "顾客价利润计算器"
+  },
+  "side_panel": {
+    "default_path": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
